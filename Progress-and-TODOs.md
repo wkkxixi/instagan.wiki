@@ -1,1 +1,5 @@
-Progress
+## Progress
+28/07/2019
+- [x] Able to train with tensorboard
+- [x] Able to train with visdom
+- [ ] Training the task **pants2skirt_mhp**. 1 GPU for visdom 1 GPU for tensorboard.  [commands here](https://github.com/wkkxixi/instagan#update). It would take roughly 3 days to complete 200 epoches with 1700+ images.
