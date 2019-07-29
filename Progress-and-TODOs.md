@@ -11,6 +11,7 @@
 - [ ] munit in another package. fork and clone
 - [ ] cityscape task pretrained munit model to translate sky
 - [ ] instagan replace object
-- [ ] maskrcnn 
+- [ ] maskrcnn: https://github.com/facebookresearch/maskrcnn-benchmark
+ 
 
 
